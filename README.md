@@ -1,0 +1,1 @@
+This is a simple NLP (Natural Language Processing) project which uses TextBlob to determine the sentiment of a customer review. Uses concept of tokenization to assign words values which then passes through polarity checker to return the sentiment of the review.
